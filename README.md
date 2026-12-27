@@ -222,7 +222,7 @@ Proxy 会自动追踪通过 `/new` 创建的 tab，闲置 15 分钟后自动关�
 
 模型或外部服务可能另行收费。
 
-[版本](https://github.com/ruodou233/web-access/tags) · [更新说明](https://github.com/ruodou233/web-access/releases)　想自动检查，可以告诉助手“以后用时帮我查新版”。说“不再提示和检查”即可关闭。支持 Python 3.9+ 的助手可在技能目录运行 `python3 -I scripts/skill_update.py --online`，读取 GitHub 公开版本清单，缓存 24 小时。GitHub 能看到请求来源。脚本不上传对话或本地文件，也不自动安装。
+[版本](https://github.com/ruodou233/web-access/tags) · [更新说明](https://github.com/ruodou233/web-access/releases)　发现新版时，助手会简述变化，问你要不要更新。平时不额外提示版本。想自动检查，可以告诉助手“以后用时帮我查新版”。说“不再提示和检查”即可关闭。支持 Python 3.9+ 的助手可在技能目录运行 `python3 -I scripts/skill_update.py --online`，读取 GitHub 公开版本清单，缓存 24 小时。GitHub 能看到请求来源。脚本不上传对话或本地文件，也不自动安装。
 
 </details>
 <!-- /skill-support -->
