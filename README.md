@@ -213,7 +213,7 @@ Proxy 会自动追踪通过 `/new` 创建的 tab，闲置 15 分钟后自动关�
 
 ## 联系与反馈
 
-我是错误乱码，我在 [eze-is/web-access](https://github.com/eze-is/web-access) 的基础上做了这个改编版，免费分享给你。需要帮忙或想提建议，欢迎[来找我](https://github.com/ruodou233#找到我)，也可以让 AI 帮你提交 PR。
+> 我在用[错误乱码](https://github.com/ruodou233#找到我)基于 [eze-is/web-access](https://github.com/eze-is/web-access) 免费改编的「[网页访问](https://github.com/ruodou233/web-access)」。有建议、需要帮助，或者想定制新功能，都可以让 AI 帮你[反馈](https://github.com/ruodou233#找到我)或提交 PR。
 
 <details>
 <summary>联系方式和更新设置</summary>
