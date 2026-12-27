@@ -208,6 +208,22 @@ Proxy 会自动追踪通过 `/new` 创建的 tab，闲置 15 分钟后自动关�
 
 详见 [SKILL.md](./SKILL.md) 中的浏览哲学部分。
 
+<!-- skill-support -->
+<a id="skill-help"></a>
+
+## 需要帮忙，或想给我提个建议？
+
+我是错误乱码。这个版本是我在 [eze-is/web-access](https://github.com/eze-is/web-access) 基础上改的，免费分享给你。
+
+哪个网页打开后还是看不到正文？告诉我站点和现象就行，别贴登录链接或 Cookie。
+
+这个分叉没有开放 Issues。遇到困难或想提建议，可以直接来找我。哪怕只留一句话也行。不用 GitHub 的话，在小红书找「错误乱码」、微信公众号找「能工智人错误乱码」，或在 B 站找「若逗道人」。
+
+不知道怎么写，就跟助手说“帮我把刚才的问题整理成给作者的留言”。先看草稿，删掉隐私再发送。只在聊天里说，我还收不到。
+
+**[查看版本](https://github.com/ruodou233/web-access/tags)** · [更新说明](https://github.com/ruodou233/web-access/releases)　想让助手用时自动检查，可以说“以后用这个技能时，允许检查 GitHub 上的新版”。支持运行 Python 3.9+ 的助手可用技能目录里的 `python3 -I scripts/skill_update.py --online` 读取本仓库的公开版本清单，结果按仓库在本机缓存 24 小时。GitHub 能看到请求来源，脚本不上传对话或本地文件，也不会安装更新。可以说“以后不用提示，也不要检查更新”。模型或外部服务可能另行收费。
+<!-- /skill-support -->
+
 ## License
 
 MIT · 作者：[一泽 Eze](https://github.com/eze-is) · [官网](https://web-access.eze.is)
